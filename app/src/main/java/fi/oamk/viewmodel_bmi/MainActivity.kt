@@ -44,7 +44,7 @@ fun Bmi (modifier: Modifier = Modifier,
     Column (
         modifier = modifier.padding(8.dp),
     ) {
-        Text(text="Body mass index",
+        Text(stringResource(R.string.body_mass_index),
             fontSize = 24.sp,
             color = MaterialTheme.colorScheme.primary,
             textAlign = TextAlign.Center,
